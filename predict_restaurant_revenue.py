@@ -78,23 +78,6 @@ plt.ylabel('Eroare (Revenue)')
 plt.legend()
 plt.show()
 
-
-# plt.plot(history.history['loss'], label='train')
-# plt.plot(history.history['val_loss'], label='val')
-# min_val_loss = min(history.history['val_loss'])
-# min_val_loss_idx = np.argmin(history.history['val_loss'])
-# plt.axhline(min_val_loss, color='red', linestyle='dashed')
-# plt.plot(
-#     min_val_loss_idx,
-#     min_val_loss,
-#     'ro',
-#     label=f'epoch: {min_val_loss_idx}'
-# )
-# plt.xlabel('Epoch Number')
-# plt.ylabel("Loss Magnitude")
-# plt.legend()
-# plt.show()
-
 trained_model = load_model('best_model.keras')
 new_df = pd.read_csv("restaurant_data_predict.csv")
 restaurant_names = new_df['Name']
