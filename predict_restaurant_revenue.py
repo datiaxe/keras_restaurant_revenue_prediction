@@ -10,7 +10,7 @@ from keras.optimizers import Adam
 from sklearn.model_selection import train_test_split
 from sklearn.preprocessing import MinMaxScaler
 import matplotlib.pyplot as plt
-from self_exercitii.project_restaurant_revenue.model_parameters import col_to_drop
+from model_parameters import col_to_drop
 
 
 df = pd.read_csv("restaurant_data.csv")
